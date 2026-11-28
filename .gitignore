@@ -1,0 +1,12 @@
+﻿/target
+/node_modules
+/ui/node_modules
+/ui/dist
+/src-tauri/target
+/src-tauri/gen/schemas
+*.exe
+*.msi
+*.msi
+Murmur.exe
+Murmur-Setup.exe
+baseline*.srt
